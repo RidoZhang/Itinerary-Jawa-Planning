@@ -1,0 +1,31 @@
+CARA PAKAI FOLDER GAMBAR INI
+=============================
+
+Taruh foto ASLI kamu di folder "images" ini dengan NAMA FILE PERSIS seperti di bawah.
+Begitu file dengan nama yang cocok ada di sini, itinerary-jawa.html otomatis akan
+menampilkan foto itu menggantikan ilustrasi. Kalau nama file tidak cocok / belum ada,
+halaman tetap tampil rapi dengan ilustrasi (tidak akan terlihat rusak/kosong).
+
+Format yang didukung: .jpg (paling aman). Kalau fotomu .png/.jpeg, ganti dulu ke .jpg
+atau ganti ekstensi nama file di dalam HTML (cari teks nama filenya, ganti sesuai punyamu).
+
+NAMA FILE YANG DIBUTUHKAN                 SARAN CARI DI GOOGLE/HP
+-------------------------------------------------------------------------
+hari1-cemoro-lawang.jpg                   "Cemoro Lawang Bromo"
+hari2-sunrise-bromo.jpg                   "sunrise Gunung Bromo Penanjakan"
+hari3-malang-batu.jpg                     "Museum Angkut Batu Malang" / "Jatim Park 3"
+hari4-malioboro.jpg                       "Jalan Malioboro Yogyakarta"
+hari5-borobudur-prambanan.jpg             "Candi Borobudur" / "Candi Prambanan"
+hari7-kota-tua.jpg                        "Kota Tua Jakarta Fatahillah"
+hari8-monas.jpg                           "Monumen Nasional Monas Jakarta"
+hari9-ancol.jpg                           "Ancol Dufan Jakarta"
+hotel-cemara-indah.jpg                    "Cemara Indah Hotel Bromo"
+hotel-cafe-lava.jpg                       "Cafe Lava Hostel Bromo"
+hotel-lava-view.jpg                       "Lava View Lodge Bromo"
+
+TIPS CEPAT DI HP:
+1. Cari fotonya di Google Images / dari galeri sendiri kalau sudah pernah kesana.
+2. Tekan lama pada foto > Download/Simpan gambar.
+3. Rename filenya sesuai daftar di atas.
+4. Pindahkan ke folder "images" ini (di aplikasi File Manager/Files).
+5. Buka itinerary-jawa.html lagi — fotonya otomatis muncul.
