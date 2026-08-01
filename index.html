@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jelajah Jawa — Bromo, Malang & Jalur Kereta ke Jakarta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jelajah Jawa — Bromo, Malang &amp; Jalur Kereta ke Jakarta</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
     --ink:#23282B;
@@ -565,361 +565,371 @@
 </style>
 </head>
 <body>
-
-  <section class="hero">
-    <div class="eyebrow">Itinerary 8 Hari · Jawa Timur — Tengah — Barat</div>
-    <h1>Bromo, Malang, lalu <em>menyusuri rel</em> kembali ke Jakarta.</h1>
-    <p class="sub" contenteditable="true">Perjalanan darat lintas Jawa: sunrise di kaldera Bromo, dua malam di Malang, lanjut kereta ke Yogyakarta, lalu kereta kembali ke Jakarta untuk 3 hari jalan-jalan kota — mall, wisata sejarah, dan hiburan tepi pantai.</p>
-    <div class="stat-row">
-      <div class="stat"><div class="num">9</div><div class="label">Hari perjalanan</div></div>
-      <div class="stat"><div class="num">4</div><div class="label">Kota disinggahi</div></div>
-      <div class="stat"><div class="num">5</div><div class="label">Moda transportasi</div></div>
-      <div class="stat"><div class="num">1</div><div class="label">Sunrise di atas awan</div></div>
-    </div>
-  </section>
-
-  <div class="daynav" id="daynav">
-    <a href="#day-1" class="daychip">1<span>Bromo</span></a>
-    <a href="#day-2" class="daychip">2<span>Sunrise</span></a>
-    <a href="#day-3" class="daychip">3<span>Malang</span></a>
-    <a href="#day-4" class="daychip">4<span>Jogja</span></a>
-    <a href="#day-5" class="daychip">5<span>Candi</span></a>
-    <a href="#day-6" class="daychip">6<span>Ke Jkt</span></a>
-    <a href="#day-7" class="daychip">7<span>Kota Tua</span></a>
-    <a href="#day-8" class="daychip">8<span>Monas</span></a>
-    <a href="#day-9" class="daychip">9<span>Ancol</span></a>
-  </div>
-
-  <div class="toolbar">
-    <span class="hint">Ketuk nomor hari di atas untuk lompat langsung ke bagian itu</span>
-    <button class="tool" id="editBtn" onclick="toggleEdit()">✎ Mode Edit</button>
-    <button class="tool" id="addBtn" onclick="addDay()">+ Tambah Hari</button>
-    <button class="tool primary" onclick="downloadHTML()">⬇ Unduh Salinan</button>
-  </div>
-
-  <div class="timeline" id="timeline">
-    <div class="timeline-rail"></div>
-
-    <!-- DAY 1 -->
-    <div class="day-card" id="day-1">
-      <div class="day-marker">
-        <div class="day-num mono">1</div>
-        <div class="transport-icon" title="Pesawat & Travel">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16l20-8-8 20-3-8-9-4z"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-bromo"><img class="real-photo" src="images/hari1-cemoro-lawang.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"/><stop offset="55%" stop-color="#5b3a2e"/><stop offset="100%" stop-color="#e0672e"/></linearGradient></defs><rect width="400" height="200" fill="url(#g1)"/><circle cx="330" cy="55" r="26" fill="#F7D9A0" opacity="0.9"/><polygon points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200" fill="#2b3a34" opacity="0.55"/><polygon points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200" fill="#1c2620" opacity="0.9"/></svg>
-          <div class="tag">Malam 1 · Cemoro Lawang</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Jakarta</span><span class="arrow">✈</span><span contenteditable="true">Surabaya</span><span class="arrow">→</span><span contenteditable="true">Cemoro Lawang</span></div>
-          <h3 contenteditable="true">Jakarta → Surabaya → Bromo</h3>
-          <p class="desc" contenteditable="true">Terbang pagi ke Surabaya, lalu lanjut naik travel/shuttle share menuju Cemoro Lawang di kaki Bromo. Sore hari bisa jalan santai menikmati udara pegunungan sebelum sunrise besok.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda 1</span><span class="v" contenteditable="true">Pesawat, ±1,5 jam</span></div>
-            <div class="item"><span class="k">Moda 2</span><span class="v" contenteditable="true">Travel/shuttle, ±3,5 jam</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 550–850rb</span></div>
-          </div>
-
-          <div class="schedule">
-            <div class="schedule-label">Jadwal jam per jam</div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">06:00</div><div class="schedule-text" contenteditable="true">Penerbangan Jakarta (CGK) → Surabaya (Juanda), pilih Citilink/Lion Air/Batik Air.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">07:30</div><div class="schedule-text" contenteditable="true">Tiba di Bandara Juanda, ambil bagasi, sarapan ringan di area bandara.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">08:00</div><div class="schedule-text" contenteditable="true">Naik travel/shuttle langsung dari bandara ke Cemoro Lawang (booking H-1 lewat WA agen travel).</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">12:00</div><div class="schedule-text" contenteditable="true">Tiba & check-in di Cemoro Lawang, titik kumpul jeep untuk besok pagi.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">13:00</div><div class="schedule-text" contenteditable="true">Istirahat, makan siang, jalan santai lihat lanskap sekitar penginapan.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">19:00</div><div class="schedule-text" contenteditable="true">Makan malam di warung lokal, siapkan jaket tebal untuk besok.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">21:00</div><div class="schedule-text" contenteditable="true">Tidur cepat — besok bangun jam 2 pagi!</div></div>
-          </div>
-
-          <div class="stay-strip">
-            <div class="schedule-label">Rekomendasi penginapan di Cemoro Lawang</div>
-            <div class="stay-cards">
-              <div class="stay-card">
-                <div class="img scene-bromo"><img class="real-photo" src="images/hotel-cemara-indah.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"/><stop offset="55%" stop-color="#5b3a2e"/><stop offset="100%" stop-color="#e0672e"/></linearGradient></defs><rect width="400" height="200" fill="url(#g1)"/><circle cx="330" cy="55" r="26" fill="#F7D9A0" opacity="0.9"/><polygon points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200" fill="#2b3a34" opacity="0.55"/><polygon points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200" fill="#1c2620" opacity="0.9"/></svg></div>
-                <div class="info">
-                  <div class="name" contenteditable="true">Cemara Indah Hotel & Tour</div>
-                  <div class="note" contenteditable="true">Paling dekat pintu masuk taman nasional & titik kumpul jeep</div>
-                </div>
-              </div>
-              <div class="stay-card">
-                <div class="img scene-bromo"><img class="real-photo" src="images/hotel-cafe-lava.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"/><stop offset="55%" stop-color="#5b3a2e"/><stop offset="100%" stop-color="#e0672e"/></linearGradient></defs><rect width="400" height="200" fill="url(#g1)"/><circle cx="330" cy="55" r="26" fill="#F7D9A0" opacity="0.9"/><polygon points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200" fill="#2b3a34" opacity="0.55"/><polygon points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200" fill="#1c2620" opacity="0.9"/></svg></div>
-                <div class="info">
-                  <div class="name" contenteditable="true">Cafe Lava Hostel</div>
-                  <div class="note" contenteditable="true">Sarapan buffet enak, cocok untuk backpacker</div>
-                </div>
-              </div>
-              <div class="stay-card">
-                <div class="img scene-bromo"><img class="real-photo" src="images/hotel-lava-view.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"/><stop offset="55%" stop-color="#5b3a2e"/><stop offset="100%" stop-color="#e0672e"/></linearGradient></defs><rect width="400" height="200" fill="url(#g1)"/><circle cx="330" cy="55" r="26" fill="#F7D9A0" opacity="0.9"/><polygon points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200" fill="#2b3a34" opacity="0.55"/><polygon points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200" fill="#1c2620" opacity="0.9"/></svg></div>
-                <div class="info">
-                  <div class="name" contenteditable="true">Lava View Lodge</div>
-                  <div class="note" contenteditable="true">View langsung ke Gunung Bromo & Batok, ~1–2,2jt/malam</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Cemoro Lawang, Bromo, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Cemoro%20Lawang%2C%20Bromo%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 2 -->
-    <div class="day-card" id="day-2">
-      <div class="day-marker">
-        <div class="day-num mono">2</div>
-        <div class="transport-icon" title="Jeep 4x4">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l1.5-5A2 2 0 0 1 6.4 6.5h11.2A2 2 0 0 1 19.5 8l1.5 5"/><path d="M2 13h20v4a1 1 0 0 1-1 1h-2a2 2 0 1 1-4 0H9a2 2 0 1 1-4 0H3a1 1 0 0 1-1-1z"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-bromo"><img class="real-photo" src="images/hari2-sunrise-bromo.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"/><stop offset="55%" stop-color="#5b3a2e"/><stop offset="100%" stop-color="#e0672e"/></linearGradient></defs><rect width="400" height="200" fill="url(#g1)"/><circle cx="330" cy="55" r="26" fill="#F7D9A0" opacity="0.9"/><polygon points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200" fill="#2b3a34" opacity="0.55"/><polygon points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200" fill="#1c2620" opacity="0.9"/></svg>
-          <div class="tag">Malam 1 · Malang</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Cemoro Lawang</span><span class="arrow">→</span><span contenteditable="true">Viewpoint Bromo</span><span class="arrow">→</span><span contenteditable="true">Malang</span></div>
-          <h3 contenteditable="true">Sunrise Bromo → turun ke Malang</h3>
-          <p class="desc" contenteditable="true">Bangun jam 3 pagi, naik jeep menuju titik sunrise (Seruni Point/King Kong Hill), lanjut ke lautan pasir dan kawah. Jeep yang sama bisa langsung mengantar turun ke Malang lewat jalur Tumpang.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Jeep 4x4 (share 4–6 orang)</span></div>
-            <div class="item"><span class="k">Durasi turun</span><span class="v" contenteditable="true">±2,5–3 jam ke Malang</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 450–600rb/jeep</span></div>
-          </div>
-
-          <div class="schedule">
-            <div class="schedule-label">Jadwal jam per jam</div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">02:30</div><div class="schedule-text" contenteditable="true">Bangun, jeep 4x4 jemput di depan penginapan (booking sehari sebelumnya).</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">03:00</div><div class="schedule-text" contenteditable="true">Berangkat naik jeep menuju viewpoint sunrise.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">03:30</div><div class="schedule-text" contenteditable="true">Tiba di Penanjakan 1 (viewpoint terbaik, view ke arah Semeru) — datang lebih awal karena cepat penuh saat weekend. Alternatif lebih sepi: King Kong Hill/Seruni Point.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">05:00</div><div class="schedule-text" contenteditable="true">Sunrise muncul — pakai jaket tebal, suhu bisa di bawah 10°C.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">06:00</div><div class="schedule-text" contenteditable="true">Turun dari viewpoint, jeep lanjut ke Kawah Bromo & lautan pasir.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">06:30</div><div class="schedule-text" contenteditable="true">Naik tangga ke bibir kawah, foto di Pasir Berbisik/Bukit Teletubbies.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">08:00</div><div class="schedule-text" contenteditable="true">Kembali ke penginapan, sarapan, check-out.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">09:00</div><div class="schedule-text" contenteditable="true">Lanjut turun ke Malang via jalur Tumpang, ±2,5–3 jam.</div></div>
-            <div class="schedule-row"><div class="schedule-time" contenteditable="true">12:00</div><div class="schedule-text" contenteditable="true">Tiba di Malang, check-in hotel, istirahat siang.</div></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Penanjakan 1, Gunung Bromo, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Penanjakan%201%2C%20Gunung%20Bromo%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 3 -->
-    <div class="day-card" id="day-3">
-      <div class="day-marker">
-        <div class="day-num mono">3</div>
-        <div class="transport-icon" title="Mobil dalam kota">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M5 10l1.5-4h11L19 10"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-museum"><img class="real-photo" src="images/hari3-malang-batu.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#241d12"/><stop offset="100%" stop-color="#C99A44"/></linearGradient></defs><rect width="400" height="200" fill="url(#g2)"/><circle cx="200" cy="95" r="55" fill="none" stroke="#F4EFE4" stroke-width="4" opacity="0.9"/><circle cx="200" cy="95" r="7" fill="#F4EFE4"/><line x1="200" y1="40" x2="200" y2="150" stroke="#F4EFE4" stroke-width="2" opacity="0.7"/><line x1="145" y1="95" x2="255" y2="95" stroke="#F4EFE4" stroke-width="2" opacity="0.7"/><line x1="161" y1="56" x2="239" y2="134" stroke="#F4EFE4" stroke-width="2" opacity="0.7"/><line x1="239" y1="56" x2="161" y2="134" stroke="#F4EFE4" stroke-width="2" opacity="0.7"/><circle cx="200" cy="40" r="5" fill="#F0A468"/><circle cx="255" cy="95" r="5" fill="#F0A468"/><circle cx="200" cy="150" r="5" fill="#F0A468"/><circle cx="145" cy="95" r="5" fill="#F0A468"/><rect x="0" y="165" width="400" height="35" fill="#1c1509" opacity="0.75"/></svg>
-          <div class="tag">Malam 2 · Malang</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Malang</span><span class="arrow">→</span><span contenteditable="true">Kota Batu</span></div>
-          <h3 contenteditable="true">Eksplorasi Malang & Batu</h3>
-          <p class="desc" contenteditable="true">Hari santai keliling kawasan Batu: Jawa Timur Park 3 untuk wisata dino & edukasi di pagi-siang hari, lalu Museum Angkut di sore-malam hari yang lebih nyaman karena tidak terlalu panas.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Taksi online / mobil sewa</span></div>
-            <div class="item"><span class="k">Jarak tempuh</span><span class="v" contenteditable="true">±20–30 menit antar lokasi</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 350–450rb (tiket + transport)</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Batu, Malang, Jawa Timur, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Batu%2C%20Malang%2C%20Jawa%20Timur%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 4 -->
-    <div class="day-card" id="day-4">
-      <div class="day-marker">
-        <div class="day-num mono">4</div>
-        <div class="transport-icon" title="Kereta Api">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="13" rx="4"/><path d="M4 11h16"/><circle cx="8.5" cy="16.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.5" cy="16.5" r="1.2" fill="currentColor" stroke="none"/><path d="M8 20l-2 2M16 20l2 2"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-street"><img class="real-photo" src="images/hari4-malioboro.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#232a33"/><stop offset="100%" stop-color="#5c6f66"/></linearGradient></defs><rect width="400" height="200" fill="url(#g3)"/><rect x="20" y="90" width="50" height="90" fill="#1b211e" opacity="0.75"/><rect x="90" y="60" width="45" height="120" fill="#1b211e" opacity="0.85"/><rect x="150" y="100" width="60" height="80" fill="#1b211e" opacity="0.75"/><rect x="230" y="70" width="50" height="110" fill="#1b211e" opacity="0.85"/><rect x="300" y="95" width="70" height="85" fill="#1b211e" opacity="0.75"/><circle cx="330" cy="45" r="4" fill="#F0A468"/><line x1="330" y1="49" x2="330" y2="95" stroke="#F0A468" stroke-width="2"/><rect x="0" y="180" width="400" height="20" fill="#14181a"/></svg>
-          <div class="tag">Malam 1 · Yogyakarta</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Malang</span><span class="arrow">🚆</span><span contenteditable="true">Yogyakarta</span></div>
-          <h3 contenteditable="true">Naik kereta ke Yogyakarta</h3>
-          <p class="desc" contenteditable="true">Dari Stasiun Malang Kota Baru, naik kereta menuju Yogyakarta. Sore hari check-in penginapan lalu jalan-jalan santai menyusuri Malioboro sambil mencicipi kuliner kaki lima.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Kereta (Malioboro Ekspres/Matarmaja)</span></div>
-            <div class="item"><span class="k">Durasi</span><span class="v" contenteditable="true">±5,5–6 jam</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 150–300rb</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Jalan Malioboro, Yogyakarta, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Jalan%20Malioboro%2C%20Yogyakarta%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 5 -->
-    <div class="day-card" id="day-5">
-      <div class="day-marker">
-        <div class="day-num mono">5</div>
-        <div class="transport-icon" title="Mobil sewa/tour">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M5 10l1.5-4h11L19 10"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-temple"><img class="real-photo" src="images/hari5-borobudur-prambanan.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2c2416"/><stop offset="100%" stop-color="#C99A44"/></linearGradient></defs><rect width="400" height="200" fill="url(#g4)"/><circle cx="330" cy="50" r="24" fill="#F7D9A0" opacity="0.9"/><polygon points="150,180 170,120 200,60 230,120 250,180" fill="#241d12" opacity="0.9"/><polygon points="90,180 105,140 125,110 145,140 160,180" fill="#241d12" opacity="0.65"/><polygon points="240,180 255,140 275,110 295,140 310,180" fill="#241d12" opacity="0.65"/><rect x="0" y="180" width="400" height="20" fill="#1c1509"/></svg>
-          <div class="tag">Malam 2 · Yogyakarta</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Yogyakarta</span><span class="arrow">→</span><span contenteditable="true">Borobudur</span><span class="arrow">→</span><span contenteditable="true">Prambanan</span></div>
-          <h3 contenteditable="true">Candi Borobudur & Prambanan</h3>
-          <p class="desc" contenteditable="true">Pagi buta ke Borobudur untuk menghindari terik dan keramaian, siang kembali ke kota untuk istirahat, sore lanjut ke Prambanan untuk menikmati siluet candi saat matahari mulai turun.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Mobil sewa + sopir (day trip)</span></div>
-            <div class="item"><span class="k">Total jarak</span><span class="v" contenteditable="true">±90 menit Borobudur, ±45 menit Prambanan</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 600–800rb (mobil + tiket masuk)</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Candi Borobudur, Magelang, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Candi%20Borobudur%2C%20Magelang%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 6 (transit day, no destination photo) -->
-    <div class="day-card" id="day-6">
-      <div class="day-marker">
-        <div class="day-num mono">6</div>
-        <div class="transport-icon" title="Kereta Api">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="13" rx="4"/><path d="M4 11h16"/><circle cx="8.5" cy="16.5" r="1.2" fill="currentColor" stroke="none"/><circle cx="15.5" cy="16.5" r="1.2" fill="currentColor" stroke="none"/><path d="M8 20l-2 2M16 20l2 2"/></svg>
-        </div>
-      </div>
-      <div class="ticket transit-only">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Yogyakarta</span><span class="arrow">🚆</span><span contenteditable="true">Jakarta</span></div>
-          <h3 contenteditable="true">Hari perjalanan: Yogyakarta → Jakarta</h3>
-          <p class="desc" contenteditable="true">Naik kereta eksekutif dari Yogyakarta langsung menuju Stasiun Gambir, Jakarta. Nikmati pemandangan terakhir sawah dan pegunungan Jawa Tengah sebelum kembali ke hiruk-pikuk ibu kota. Tiba sore/malam, check-in penginapan dan istirahat.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Kereta (Taksaka/Argo Lawu/Argo Dwipangga)</span></div>
-            <div class="item"><span class="k">Durasi</span><span class="v" contenteditable="true">±7,5–8 jam</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 300–500rb</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Stasiun Tugu Yogyakarta, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Stasiun%20Tugu%20Yogyakarta%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 7 -->
-    <div class="day-card" id="day-7">
-      <div class="day-marker">
-        <div class="day-num mono">7</div>
-        <div class="transport-icon" title="Taksi online/mobil">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M5 10l1.5-4h11L19 10"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-heritage"><img class="real-photo" src="images/hari7-kota-tua.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#211d18"/><stop offset="100%" stop-color="#8f8266"/></linearGradient></defs><rect width="400" height="200" fill="url(#g5)"/><rect x="110" y="90" width="180" height="90" fill="#2a2419" opacity="0.9"/><polygon points="90,90 200,40 310,90" fill="#332b1c" opacity="0.95"/><rect x="140" y="110" width="16" height="40" fill="#C99A44" opacity="0.8"/><rect x="192" y="110" width="16" height="40" fill="#C99A44" opacity="0.8"/><rect x="244" y="110" width="16" height="40" fill="#C99A44" opacity="0.8"/><circle cx="200" cy="65" r="10" fill="none" stroke="#F4EFE4" stroke-width="2"/><rect x="0" y="180" width="400" height="20" fill="#14100c"/></svg>
-          <div class="tag">Jakarta · Hari 1</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Kota Tua</span><span class="arrow">→</span><span contenteditable="true">Grand Indonesia</span></div>
-          <h3 contenteditable="true">Kota Tua & belanja di Grand Indonesia</h3>
-          <p class="desc" contenteditable="true">Pagi jelajahi Kota Tua: Taman Fatahillah, museum-museum era kolonial, dan sepeda ontel khas Batavia. Siang istirahat, lalu sore-malam lanjut ke Grand Indonesia untuk makan malam dan belanja di salah satu mall terbesar Jakarta.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Taksi online/MRT+TransJakarta</span></div>
-            <div class="item"><span class="k">Highlight</span><span class="v" contenteditable="true">Wisata sejarah + mall</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 250–400rb (tanpa belanja)</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Kota Tua Jakarta, Fatahillah, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Kota%20Tua%20Jakarta%2C%20Fatahillah%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 8 -->
-    <div class="day-card" id="day-8">
-      <div class="day-marker">
-        <div class="day-num mono">8</div>
-        <div class="transport-icon" title="Taksi online/mobil">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M5 10l1.5-4h11L19 10"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-monument"><img class="real-photo" src="images/hari8-monas.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1B211E"/><stop offset="100%" stop-color="#4B5D46"/></linearGradient></defs><rect width="400" height="200" fill="url(#g6)"/><polygon points="185,180 185,70 200,30 215,70 215,180" fill="#241d12" opacity="0.95"/><circle cx="200" cy="24" r="7" fill="#E0672E"/><rect x="130" y="180" width="140" height="10" fill="#241d12" opacity="0.7"/><circle cx="150" cy="185" r="5" fill="#1b211e" opacity="0.6"/><circle cx="250" cy="185" r="5" fill="#1b211e" opacity="0.6"/></svg>
-          <div class="tag">Jakarta · Hari 2</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Monas</span><span class="arrow">→</span><span contenteditable="true">Bundaran HI / Thamrin</span></div>
-          <h3 contenteditable="true">Monas & pusat kota modern</h3>
-          <p class="desc" contenteditable="true">Pagi naik ke puncak Monas untuk melihat panorama Jakarta dari atas, mampir ke museum sejarah di dalamnya. Sore jalan-jalan santai di sekitar Bundaran HI, lalu lanjut nongkrong atau belanja di mall sekitar Thamrin/Senayan.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Taksi online/MRT</span></div>
-            <div class="item"><span class="k">Tips</span><span class="v" contenteditable="true">Booking tiket puncak Monas online lebih dulu</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 200–350rb (tanpa belanja)</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Monumen Nasional, Jakarta, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Monumen%20Nasional%2C%20Jakarta%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <!-- DAY 9 -->
-    <div class="day-card" id="day-9">
-      <div class="day-marker">
-        <div class="day-num mono">9</div>
-        <div class="transport-icon" title="Taksi online/mobil">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="18" height="8" rx="2"/><path d="M5 10l1.5-4h11L19 10"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/></svg>
-        </div>
-      </div>
-      <div class="ticket">
-        <button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
-        <div class="ticket-media scene-beach"><img class="real-photo" src="images/hari9-ancol.jpg" alt="" onerror="this.style.display='none'"><svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#102431"/><stop offset="100%" stop-color="#F0A468"/></linearGradient></defs><rect width="400" height="200" fill="url(#g7)"/><circle cx="90" cy="65" r="40" fill="none" stroke="#F4EFE4" stroke-width="3" opacity="0.9"/><circle cx="90" cy="65" r="5" fill="#F4EFE4"/><circle cx="310" cy="50" r="20" fill="#F7D9A0" opacity="0.85"/><path d="M0 150 Q40 130 80 150 T160 150 T240 150 T320 150 T400 150 V200 H0 Z" fill="#0e3a45" opacity="0.8"/><path d="M0 168 Q40 148 80 168 T160 168 T240 168 T320 168 T400 168 V200 H0 Z" fill="#0a2c35" opacity="0.9"/></svg>
-          <div class="tag">Jakarta · Hari 3 (Terakhir)</div>
-        </div>
-        <div class="ticket-body">
-          <div class="route-line"><span contenteditable="true">Ancol</span><span class="arrow">→</span><span contenteditable="true">PIK Avenue</span></div>
-          <h3 contenteditable="true">Ancol seharian, lalu PIK Avenue</h3>
-          <p class="desc" contenteditable="true">Seharian penuh di Ancol — Dunia Fantasi untuk wahana, atau Sea World/Jakarta Aquarium untuk yang lebih santai. Malam terakhir, tutup trip dengan nongkrong di PIK Avenue: kafe estetik, bioskop, dan suasana modern tepi laut.</p>
-          <div class="meta-row">
-            <div class="item"><span class="k">Moda</span><span class="v" contenteditable="true">Taksi online/mobil sewa</span></div>
-            <div class="item"><span class="k">Highlight</span><span class="v" contenteditable="true">Wahana + kuliner malam</span></div>
-            <div class="item"><span class="k">Estimasi biaya</span><span class="v" contenteditable="true">Rp 400–600rb (termasuk tiket Dufan)</span></div>
-          </div>
-        </div>
-
-          <div class="map-link"><div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px;flex-shrink:0;"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span contenteditable="true">Ancol Dreamland, Jakarta, Indonesia</span></div><a class="map-btn" href="https://www.google.com/maps/search/?api=1&query=Ancol%20Dreamland%2C%20Jakarta%2C%20Indonesia" target="_blank" rel="noopener">Buka di Maps ↗</a></div>
-      </div>
-    </div>
-
-    <div class="add-day-wrap">
-      <button class="tool" onclick="addDay()">+ Tambah Hari Baru</button>
-    </div>
-  </div>
-
-  <div class="tips">
-    <h2>Tips hemat waktu &amp; biaya</h2>
-    <div class="sub">Catatan singkat, bisa ikut diedit di Mode Edit</div>
-    <ul>
-      <li><span class="dot">✓</span><span contenteditable="true">Pesan tiket kereta lewat KAI Access H-30 untuk harga paling murah, terutama kelas ekonomi/bisnis.</span></li>
-      <li><span class="dot">✓</span><span contenteditable="true">Cari paket jeep Bromo yang sudah termasuk antar turun ke Malang, jadi tak perlu bayar transport tambahan.</span></li>
-      <li><span class="dot">✓</span><span contenteditable="true">Rute Yogyakarta–Jakarta paling panjang; naik pesawat (±1,5 jam) jika ingin lebih hemat waktu, atau tetap kereta untuk hemat biaya sambil menikmati pemandangan.</span></li>
-      <li><span class="dot">✓</span><span contenteditable="true">Selama di Jakarta, pakai MRT/TransJakarta untuk rute dekat stasiun (Monas, Kota Tua, Thamrin) biar hemat dan bebas macet, baru pakai taksi online untuk area yang lebih jauh seperti Ancol atau PIK.</span></li>
-    </ul>
-  </div>
-
-  <footer class="credit">Halaman ini untuk dilihat & catatan pribadi (edit tersimpan di HP/browser masing-masing). Untuk edit bareng teman secara real-time, pakai spreadsheet itinerary yang di-share lewat Google Drive.</footer>
-
+<section class="hero">
+<div class="eyebrow" data-i18n="1">Itinerary 8 Hari · Jawa Timur — Tengah — Barat</div>
+<h1 id="heroTitle">Bromo, Malang, lalu <em>menyusuri rel</em> kembali ke Jakarta.</h1>
+<p class="sub" contenteditable="true" data-i18n="1">Perjalanan darat lintas Jawa: sunrise di kaldera Bromo, dua malam di Malang, lanjut kereta ke Yogyakarta, lalu kereta kembali ke Jakarta untuk 3 hari jalan-jalan kota — mall, wisata sejarah, dan hiburan tepi pantai.</p>
+<div class="stat-row">
+<div class="stat"><div class="num">9</div><div class="label" data-i18n="1">Hari perjalanan</div></div>
+<div class="stat"><div class="num">4</div><div class="label" data-i18n="1">Kota disinggahi</div></div>
+<div class="stat"><div class="num">5</div><div class="label" data-i18n="1">Moda transportasi</div></div>
+<div class="stat"><div class="num">1</div><div class="label" data-i18n="1">Sunrise di atas awan</div></div>
+</div>
+</section>
+<div class="daynav" id="daynav">
+<a class="daychip" href="#day-1">1<span data-i18n="1">Bromo</span></a>
+<a class="daychip" href="#day-2">2<span data-i18n="1">Sunrise</span></a>
+<a class="daychip" href="#day-3">3<span data-i18n="1">Malang</span></a>
+<a class="daychip" href="#day-4">4<span data-i18n="1">Jogja</span></a>
+<a class="daychip" href="#day-5">5<span data-i18n="1">Candi</span></a>
+<a class="daychip" href="#day-6">6<span data-i18n="1">Ke Jkt</span></a>
+<a class="daychip" href="#day-7">7<span data-i18n="1">Kota Tua</span></a>
+<a class="daychip" href="#day-8">8<span data-i18n="1">Monas</span></a>
+<a class="daychip" href="#day-9">9<span data-i18n="1">Ancol</span></a>
+</div>
+<div class="toolbar">
+<span class="hint" data-i18n="1">Ketuk nomor hari di atas untuk lompat langsung ke bagian itu</span>
+<button class="tool" data-i18n-edit="1" id="editBtn" onclick="toggleEdit()">✎ Mode Edit</button>
+<button class="tool" id="langBtn" onclick="toggleLang()">🌐 中文</button>
+<button class="tool" data-i18n="1" id="addBtn" onclick="addDay()">+ Tambah Hari</button>
+<button class="tool primary" onclick="downloadHTML()">⬇ Unduh Salinan</button>
+</div>
+<div class="timeline" id="timeline">
+<div class="timeline-rail"></div>
+<!-- DAY 1 -->
+<div class="day-card" id="day-1">
+<div class="day-marker">
+<div class="day-num mono">1</div>
+<div class="transport-icon" title="Pesawat &amp; Travel">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M2 16l20-8-8 20-3-8-9-4z"></path></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-bromo"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari1-cemoro-lawang.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"></stop><stop offset="55%" stop-color="#5b3a2e"></stop><stop offset="100%" stop-color="#e0672e"></stop></lineargradient></defs><rect fill="url(#g1)" height="200" width="400"></rect><circle cx="330" cy="55" fill="#F7D9A0" opacity="0.9" r="26"></circle><polygon fill="#2b3a34" opacity="0.55" points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200"></polygon><polygon fill="#1c2620" opacity="0.9" points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200"></polygon></svg>
+<div class="tag">Malam 1 · Cemoro Lawang</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Jakarta</span><span class="arrow">✈</span><span contenteditable="true" data-i18n="1">Surabaya</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Cemoro Lawang</span></div>
+<h3 contenteditable="true" data-i18n="1">Jakarta → Surabaya → Bromo</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Terbang pagi ke Surabaya, lalu lanjut naik travel/shuttle share menuju Cemoro Lawang di kaki Bromo. Sore hari bisa jalan santai menikmati udara pegunungan sebelum sunrise besok.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda 1</span><span class="v" contenteditable="true" data-i18n="1">Pesawat, ±1,5 jam</span></div>
+<div class="item"><span class="k" data-i18n="1">Moda 2</span><span class="v" contenteditable="true" data-i18n="1">Travel/shuttle, ±3,5 jam</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 550–850rb</span></div>
+</div>
+<div class="schedule">
+<div class="schedule-label" data-i18n="1">Jadwal jam per jam</div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">06:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Penerbangan Jakarta (CGK) → Surabaya (Juanda), pilih Citilink/Lion Air/Batik Air.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">07:30</div><div class="schedule-text" contenteditable="true" data-i18n="1">Tiba di Bandara Juanda, ambil bagasi, sarapan ringan di area bandara.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">08:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Naik travel/shuttle langsung dari bandara ke Cemoro Lawang (booking H-1 lewat WA agen travel).</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">12:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Tiba &amp; check-in di Cemoro Lawang, titik kumpul jeep untuk besok pagi.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">13:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Istirahat, makan siang, jalan santai lihat lanskap sekitar penginapan.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">19:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Makan malam di warung lokal, siapkan jaket tebal untuk besok.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">21:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Tidur cepat — besok bangun jam 2 pagi!</div></div>
+</div>
+<div class="stay-strip">
+<div class="schedule-label" data-i18n="1">Rekomendasi penginapan di Cemoro Lawang</div>
+<div class="stay-cards">
+<div class="stay-card">
+<div class="img scene-bromo"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hotel-cemara-indah.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"></stop><stop offset="55%" stop-color="#5b3a2e"></stop><stop offset="100%" stop-color="#e0672e"></stop></lineargradient></defs><rect fill="url(#g1)" height="200" width="400"></rect><circle cx="330" cy="55" fill="#F7D9A0" opacity="0.9" r="26"></circle><polygon fill="#2b3a34" opacity="0.55" points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200"></polygon><polygon fill="#1c2620" opacity="0.9" points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200"></polygon></svg></div>
+<div class="info">
+<div class="name" contenteditable="true" data-i18n="1">Cemara Indah Hotel &amp; Tour</div>
+<div class="note" contenteditable="true" data-i18n="1">Paling dekat pintu masuk taman nasional &amp; titik kumpul jeep</div>
+</div>
+</div>
+<div class="stay-card">
+<div class="img scene-bromo"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hotel-cafe-lava.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"></stop><stop offset="55%" stop-color="#5b3a2e"></stop><stop offset="100%" stop-color="#e0672e"></stop></lineargradient></defs><rect fill="url(#g1)" height="200" width="400"></rect><circle cx="330" cy="55" fill="#F7D9A0" opacity="0.9" r="26"></circle><polygon fill="#2b3a34" opacity="0.55" points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200"></polygon><polygon fill="#1c2620" opacity="0.9" points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200"></polygon></svg></div>
+<div class="info">
+<div class="name" contenteditable="true" data-i18n="1">Cafe Lava Hostel</div>
+<div class="note" contenteditable="true" data-i18n="1">Sarapan buffet enak, cocok untuk backpacker</div>
+</div>
+</div>
+<div class="stay-card">
+<div class="img scene-bromo"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hotel-lava-view.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"></stop><stop offset="55%" stop-color="#5b3a2e"></stop><stop offset="100%" stop-color="#e0672e"></stop></lineargradient></defs><rect fill="url(#g1)" height="200" width="400"></rect><circle cx="330" cy="55" fill="#F7D9A0" opacity="0.9" r="26"></circle><polygon fill="#2b3a34" opacity="0.55" points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200"></polygon><polygon fill="#1c2620" opacity="0.9" points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200"></polygon></svg></div>
+<div class="info">
+<div class="name" contenteditable="true" data-i18n="1">Lava View Lodge</div>
+<div class="note" contenteditable="true" data-i18n="1">View langsung ke Gunung Bromo &amp; Batok, ~1–2,2jt/malam</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Cemoro Lawang, Bromo, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Cemoro%20Lawang%2C%20Bromo%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 2 -->
+<div class="day-card" id="day-2">
+<div class="day-marker">
+<div class="day-num mono">2</div>
+<div class="transport-icon" title="Jeep 4x4">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M3 13l1.5-5A2 2 0 0 1 6.4 6.5h11.2A2 2 0 0 1 19.5 8l1.5 5"></path><path d="M2 13h20v4a1 1 0 0 1-1 1h-2a2 2 0 1 1-4 0H9a2 2 0 1 1-4 0H3a1 1 0 0 1-1-1z"></path></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-bromo"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari2-sunrise-bromo.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1b2a3a"></stop><stop offset="55%" stop-color="#5b3a2e"></stop><stop offset="100%" stop-color="#e0672e"></stop></lineargradient></defs><rect fill="url(#g1)" height="200" width="400"></rect><circle cx="330" cy="55" fill="#F7D9A0" opacity="0.9" r="26"></circle><polygon fill="#2b3a34" opacity="0.55" points="0,160 60,90 110,140 150,70 200,150 260,95 320,150 400,120 400,200 0,200"></polygon><polygon fill="#1c2620" opacity="0.9" points="0,200 90,120 160,175 230,110 300,180 400,150 400,200 0,200"></polygon></svg>
+<div class="tag">Malam 1 · Malang</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Cemoro Lawang</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Viewpoint Bromo</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Malang</span></div>
+<h3 contenteditable="true" data-i18n="1">Sunrise Bromo → turun ke Malang</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Bangun jam 3 pagi, naik jeep menuju titik sunrise (Seruni Point/King Kong Hill), lanjut ke lautan pasir dan kawah. Jeep yang sama bisa langsung mengantar turun ke Malang lewat jalur Tumpang.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Jeep 4x4 (share 4–6 orang)</span></div>
+<div class="item"><span class="k" data-i18n="1">Durasi turun</span><span class="v" contenteditable="true" data-i18n="1">±2,5–3 jam ke Malang</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 450–600rb/jeep</span></div>
+</div>
+<div class="schedule">
+<div class="schedule-label" data-i18n="1">Jadwal jam per jam</div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">02:30</div><div class="schedule-text" contenteditable="true" data-i18n="1">Bangun, jeep 4x4 jemput di depan penginapan (booking sehari sebelumnya).</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">03:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Berangkat naik jeep menuju viewpoint sunrise.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">03:30</div><div class="schedule-text" contenteditable="true" data-i18n="1">Tiba di Penanjakan 1 (viewpoint terbaik, view ke arah Semeru) — datang lebih awal karena cepat penuh saat weekend. Alternatif lebih sepi: King Kong Hill/Seruni Point.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">05:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Sunrise muncul — pakai jaket tebal, suhu bisa di bawah 10°C.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">06:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Turun dari viewpoint, jeep lanjut ke Kawah Bromo &amp; lautan pasir.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">06:30</div><div class="schedule-text" contenteditable="true" data-i18n="1">Naik tangga ke bibir kawah, foto di Pasir Berbisik/Bukit Teletubbies.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">08:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Kembali ke penginapan, sarapan, check-out.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">09:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Lanjut turun ke Malang via jalur Tumpang, ±2,5–3 jam.</div></div>
+<div class="schedule-row"><div class="schedule-time" contenteditable="true">12:00</div><div class="schedule-text" contenteditable="true" data-i18n="1">Tiba di Malang, check-in hotel, istirahat siang.</div></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Penanjakan 1, Gunung Bromo, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Penanjakan%201%2C%20Gunung%20Bromo%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 3 -->
+<div class="day-card" id="day-3">
+<div class="day-marker">
+<div class="day-num mono">3</div>
+<div class="transport-icon" title="Mobil dalam kota">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="10"></rect><path d="M5 10l1.5-4h11L19 10"></path><circle cx="7.5" cy="18" r="1.5"></circle><circle cx="16.5" cy="18" r="1.5"></circle></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-museum"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari3-malang-batu.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g2" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#241d12"></stop><stop offset="100%" stop-color="#C99A44"></stop></lineargradient></defs><rect fill="url(#g2)" height="200" width="400"></rect><circle cx="200" cy="95" fill="none" opacity="0.9" r="55" stroke="#F4EFE4" stroke-width="4"></circle><circle cx="200" cy="95" fill="#F4EFE4" r="7"></circle><line opacity="0.7" stroke="#F4EFE4" stroke-width="2" x1="200" x2="200" y1="40" y2="150"></line><line opacity="0.7" stroke="#F4EFE4" stroke-width="2" x1="145" x2="255" y1="95" y2="95"></line><line opacity="0.7" stroke="#F4EFE4" stroke-width="2" x1="161" x2="239" y1="56" y2="134"></line><line opacity="0.7" stroke="#F4EFE4" stroke-width="2" x1="239" x2="161" y1="56" y2="134"></line><circle cx="200" cy="40" fill="#F0A468" r="5"></circle><circle cx="255" cy="95" fill="#F0A468" r="5"></circle><circle cx="200" cy="150" fill="#F0A468" r="5"></circle><circle cx="145" cy="95" fill="#F0A468" r="5"></circle><rect fill="#1c1509" height="35" opacity="0.75" width="400" x="0" y="165"></rect></svg>
+<div class="tag">Malam 2 · Malang</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Malang</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Kota Batu</span></div>
+<h3 contenteditable="true" data-i18n="1">Eksplorasi Malang &amp; Batu</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Hari santai keliling kawasan Batu: Jawa Timur Park 3 untuk wisata dino &amp; edukasi di pagi-siang hari, lalu Museum Angkut di sore-malam hari yang lebih nyaman karena tidak terlalu panas.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Taksi online / mobil sewa</span></div>
+<div class="item"><span class="k" data-i18n="1">Jarak tempuh</span><span class="v" contenteditable="true" data-i18n="1">±20–30 menit antar lokasi</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 350–450rb (tiket + transport)</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Batu, Malang, Jawa Timur, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Batu%2C%20Malang%2C%20Jawa%20Timur%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 4 -->
+<div class="day-card" id="day-4">
+<div class="day-marker">
+<div class="day-num mono">4</div>
+<div class="transport-icon" title="Kereta Api">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="4" width="16" x="4" y="3"></rect><path d="M4 11h16"></path><circle cx="8.5" cy="16.5" fill="currentColor" r="1.2" stroke="none"></circle><circle cx="15.5" cy="16.5" fill="currentColor" r="1.2" stroke="none"></circle><path d="M8 20l-2 2M16 20l2 2"></path></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-street"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari4-malioboro.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g3" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#232a33"></stop><stop offset="100%" stop-color="#5c6f66"></stop></lineargradient></defs><rect fill="url(#g3)" height="200" width="400"></rect><rect fill="#1b211e" height="90" opacity="0.75" width="50" x="20" y="90"></rect><rect fill="#1b211e" height="120" opacity="0.85" width="45" x="90" y="60"></rect><rect fill="#1b211e" height="80" opacity="0.75" width="60" x="150" y="100"></rect><rect fill="#1b211e" height="110" opacity="0.85" width="50" x="230" y="70"></rect><rect fill="#1b211e" height="85" opacity="0.75" width="70" x="300" y="95"></rect><circle cx="330" cy="45" fill="#F0A468" r="4"></circle><line stroke="#F0A468" stroke-width="2" x1="330" x2="330" y1="49" y2="95"></line><rect fill="#14181a" height="20" width="400" x="0" y="180"></rect></svg>
+<div class="tag">Malam 1 · Yogyakarta</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Malang</span><span class="arrow">🚆</span><span contenteditable="true" data-i18n="1">Yogyakarta</span></div>
+<h3 contenteditable="true" data-i18n="1">Naik kereta ke Yogyakarta</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Dari Stasiun Malang Kota Baru, naik kereta menuju Yogyakarta. Sore hari check-in penginapan lalu jalan-jalan santai menyusuri Malioboro sambil mencicipi kuliner kaki lima.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Kereta (Malioboro Ekspres/Matarmaja)</span></div>
+<div class="item"><span class="k" data-i18n="1">Durasi</span><span class="v" contenteditable="true" data-i18n="1">±5,5–6 jam</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 150–300rb</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Jalan Malioboro, Yogyakarta, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Jalan%20Malioboro%2C%20Yogyakarta%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 5 -->
+<div class="day-card" id="day-5">
+<div class="day-marker">
+<div class="day-num mono">5</div>
+<div class="transport-icon" title="Mobil sewa/tour">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="10"></rect><path d="M5 10l1.5-4h11L19 10"></path><circle cx="7.5" cy="18" r="1.5"></circle><circle cx="16.5" cy="18" r="1.5"></circle></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-temple"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari5-borobudur-prambanan.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g4" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#2c2416"></stop><stop offset="100%" stop-color="#C99A44"></stop></lineargradient></defs><rect fill="url(#g4)" height="200" width="400"></rect><circle cx="330" cy="50" fill="#F7D9A0" opacity="0.9" r="24"></circle><polygon fill="#241d12" opacity="0.9" points="150,180 170,120 200,60 230,120 250,180"></polygon><polygon fill="#241d12" opacity="0.65" points="90,180 105,140 125,110 145,140 160,180"></polygon><polygon fill="#241d12" opacity="0.65" points="240,180 255,140 275,110 295,140 310,180"></polygon><rect fill="#1c1509" height="20" width="400" x="0" y="180"></rect></svg>
+<div class="tag">Malam 2 · Yogyakarta</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Yogyakarta</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Borobudur</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Prambanan</span></div>
+<h3 contenteditable="true" data-i18n="1">Candi Borobudur &amp; Prambanan</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Pagi buta ke Borobudur untuk menghindari terik dan keramaian, siang kembali ke kota untuk istirahat, sore lanjut ke Prambanan untuk menikmati siluet candi saat matahari mulai turun.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Mobil sewa + sopir (day trip)</span></div>
+<div class="item"><span class="k" data-i18n="1">Total jarak</span><span class="v" contenteditable="true" data-i18n="1">±90 menit Borobudur, ±45 menit Prambanan</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 600–800rb (mobil + tiket masuk)</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Candi Borobudur, Magelang, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Candi%20Borobudur%2C%20Magelang%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 6 (transit day, no destination photo) -->
+<div class="day-card" id="day-6">
+<div class="day-marker">
+<div class="day-num mono">6</div>
+<div class="transport-icon" title="Kereta Api">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="13" rx="4" width="16" x="4" y="3"></rect><path d="M4 11h16"></path><circle cx="8.5" cy="16.5" fill="currentColor" r="1.2" stroke="none"></circle><circle cx="15.5" cy="16.5" fill="currentColor" r="1.2" stroke="none"></circle><path d="M8 20l-2 2M16 20l2 2"></path></svg>
+</div>
+</div>
+<div class="ticket transit-only">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Yogyakarta</span><span class="arrow">🚆</span><span contenteditable="true" data-i18n="1">Jakarta</span></div>
+<h3 contenteditable="true" data-i18n="1">Hari perjalanan: Yogyakarta → Jakarta</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Naik kereta eksekutif dari Yogyakarta langsung menuju Stasiun Gambir, Jakarta. Nikmati pemandangan terakhir sawah dan pegunungan Jawa Tengah sebelum kembali ke hiruk-pikuk ibu kota. Tiba sore/malam, check-in penginapan dan istirahat.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Kereta (Taksaka/Argo Lawu/Argo Dwipangga)</span></div>
+<div class="item"><span class="k" data-i18n="1">Durasi</span><span class="v" contenteditable="true" data-i18n="1">±7,5–8 jam</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 300–500rb</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Stasiun Tugu Yogyakarta, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Stasiun%20Tugu%20Yogyakarta%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 7 -->
+<div class="day-card" id="day-7">
+<div class="day-marker">
+<div class="day-num mono">7</div>
+<div class="transport-icon" title="Taksi online/mobil">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="10"></rect><path d="M5 10l1.5-4h11L19 10"></path><circle cx="7.5" cy="18" r="1.5"></circle><circle cx="16.5" cy="18" r="1.5"></circle></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-heritage"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari7-kota-tua.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g5" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#211d18"></stop><stop offset="100%" stop-color="#8f8266"></stop></lineargradient></defs><rect fill="url(#g5)" height="200" width="400"></rect><rect fill="#2a2419" height="90" opacity="0.9" width="180" x="110" y="90"></rect><polygon fill="#332b1c" opacity="0.95" points="90,90 200,40 310,90"></polygon><rect fill="#C99A44" height="40" opacity="0.8" width="16" x="140" y="110"></rect><rect fill="#C99A44" height="40" opacity="0.8" width="16" x="192" y="110"></rect><rect fill="#C99A44" height="40" opacity="0.8" width="16" x="244" y="110"></rect><circle cx="200" cy="65" fill="none" r="10" stroke="#F4EFE4" stroke-width="2"></circle><rect fill="#14100c" height="20" width="400" x="0" y="180"></rect></svg>
+<div class="tag">Jakarta · Hari 1</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Kota Tua</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Grand Indonesia</span></div>
+<h3 contenteditable="true" data-i18n="1">Kota Tua &amp; belanja di Grand Indonesia</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Pagi jelajahi Kota Tua: Taman Fatahillah, museum-museum era kolonial, dan sepeda ontel khas Batavia. Siang istirahat, lalu sore-malam lanjut ke Grand Indonesia untuk makan malam dan belanja di salah satu mall terbesar Jakarta.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Taksi online/MRT+TransJakarta</span></div>
+<div class="item"><span class="k" data-i18n="1">Highlight</span><span class="v" contenteditable="true" data-i18n="1">Wisata sejarah + mall</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 250–400rb (tanpa belanja)</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Kota Tua Jakarta, Fatahillah, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Kota%20Tua%20Jakarta%2C%20Fatahillah%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 8 -->
+<div class="day-card" id="day-8">
+<div class="day-marker">
+<div class="day-num mono">8</div>
+<div class="transport-icon" title="Taksi online/mobil">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="10"></rect><path d="M5 10l1.5-4h11L19 10"></path><circle cx="7.5" cy="18" r="1.5"></circle><circle cx="16.5" cy="18" r="1.5"></circle></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-monument"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari8-monas.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g6" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#1B211E"></stop><stop offset="100%" stop-color="#4B5D46"></stop></lineargradient></defs><rect fill="url(#g6)" height="200" width="400"></rect><polygon fill="#241d12" opacity="0.95" points="185,180 185,70 200,30 215,70 215,180"></polygon><circle cx="200" cy="24" fill="#E0672E" r="7"></circle><rect fill="#241d12" height="10" opacity="0.7" width="140" x="130" y="180"></rect><circle cx="150" cy="185" fill="#1b211e" opacity="0.6" r="5"></circle><circle cx="250" cy="185" fill="#1b211e" opacity="0.6" r="5"></circle></svg>
+<div class="tag">Jakarta · Hari 2</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Monas</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">Bundaran HI / Thamrin</span></div>
+<h3 contenteditable="true" data-i18n="1">Monas &amp; pusat kota modern</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Pagi naik ke puncak Monas untuk melihat panorama Jakarta dari atas, mampir ke museum sejarah di dalamnya. Sore jalan-jalan santai di sekitar Bundaran HI, lalu lanjut nongkrong atau belanja di mall sekitar Thamrin/Senayan.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Taksi online/MRT</span></div>
+<div class="item"><span class="k" data-i18n="1">Tips</span><span class="v" contenteditable="true" data-i18n="1">Booking tiket puncak Monas online lebih dulu</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 200–350rb (tanpa belanja)</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Monumen Nasional, Jakarta, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Monumen%20Nasional%2C%20Jakarta%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<!-- DAY 9 -->
+<div class="day-card" id="day-9">
+<div class="day-marker">
+<div class="day-num mono">9</div>
+<div class="transport-icon" title="Taksi online/mobil">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="8" rx="2" width="18" x="3" y="10"></rect><path d="M5 10l1.5-4h11L19 10"></path><circle cx="7.5" cy="18" r="1.5"></circle><circle cx="16.5" cy="18" r="1.5"></circle></svg>
+</div>
+</div>
+<div class="ticket">
+<button class="day-delete" onclick="this.closest('.day-card').remove()">✕</button>
+<div class="ticket-media scene-beach"><img alt="" class="real-photo" onerror="this.style.display='none'" src="images/hari9-ancol.jpg"/><svg preserveaspectratio="xMidYMid slice" viewbox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><defs><lineargradient id="g7" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#102431"></stop><stop offset="100%" stop-color="#F0A468"></stop></lineargradient></defs><rect fill="url(#g7)" height="200" width="400"></rect><circle cx="90" cy="65" fill="none" opacity="0.9" r="40" stroke="#F4EFE4" stroke-width="3"></circle><circle cx="90" cy="65" fill="#F4EFE4" r="5"></circle><circle cx="310" cy="50" fill="#F7D9A0" opacity="0.85" r="20"></circle><path d="M0 150 Q40 130 80 150 T160 150 T240 150 T320 150 T400 150 V200 H0 Z" fill="#0e3a45" opacity="0.8"></path><path d="M0 168 Q40 148 80 168 T160 168 T240 168 T320 168 T400 168 V200 H0 Z" fill="#0a2c35" opacity="0.9"></path></svg>
+<div class="tag">Jakarta · Hari 3 (Terakhir)</div>
+</div>
+<div class="ticket-body">
+<div class="route-line"><span contenteditable="true" data-i18n="1">Ancol</span><span class="arrow">→</span><span contenteditable="true" data-i18n="1">PIK Avenue</span></div>
+<h3 contenteditable="true" data-i18n="1">Ancol seharian, lalu PIK Avenue</h3>
+<p class="desc" contenteditable="true" data-i18n="1">Seharian penuh di Ancol — Dunia Fantasi untuk wahana, atau Sea World/Jakarta Aquarium untuk yang lebih santai. Malam terakhir, tutup trip dengan nongkrong di PIK Avenue: kafe estetik, bioskop, dan suasana modern tepi laut.</p>
+<div class="meta-row">
+<div class="item"><span class="k" data-i18n="1">Moda</span><span class="v" contenteditable="true" data-i18n="1">Taksi online/mobil sewa</span></div>
+<div class="item"><span class="k" data-i18n="1">Highlight</span><span class="v" contenteditable="true" data-i18n="1">Wahana + kuliner malam</span></div>
+<div class="item"><span class="k" data-i18n="1">Estimasi biaya</span><span class="v" contenteditable="true" data-i18n="1">Rp 400–600rb (termasuk tiket Dufan)</span></div>
+</div>
+</div>
+<div class="map-link"><div class="loc"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="width:16px;height:16px;flex-shrink:0;" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span contenteditable="true" data-i18n="1">Ancol Dreamland, Jakarta, Indonesia</span></div><a class="map-btn" data-i18n="1" href="https://www.google.com/maps/search/?api=1&amp;query=Ancol%20Dreamland%2C%20Jakarta%2C%20Indonesia" rel="noopener" target="_blank">Buka di Maps ↗</a></div>
+</div>
+</div>
+<div class="add-day-wrap">
+<button class="tool" onclick="addDay()">+ Tambah Hari Baru</button>
+</div>
+</div>
+<div class="tips">
+<h2 data-i18n="1">Tips hemat waktu &amp; biaya</h2>
+<div class="sub" data-i18n="1">Catatan singkat, bisa ikut diedit di Mode Edit</div>
+<ul>
+<li><span class="dot">✓</span><span contenteditable="true" data-i18n="1">Pesan tiket kereta lewat KAI Access H-30 untuk harga paling murah, terutama kelas ekonomi/bisnis.</span></li>
+<li><span class="dot">✓</span><span contenteditable="true" data-i18n="1">Cari paket jeep Bromo yang sudah termasuk antar turun ke Malang, jadi tak perlu bayar transport tambahan.</span></li>
+<li><span class="dot">✓</span><span contenteditable="true" data-i18n="1">Rute Yogyakarta–Jakarta paling panjang; naik pesawat (±1,5 jam) jika ingin lebih hemat waktu, atau tetap kereta untuk hemat biaya sambil menikmati pemandangan.</span></li>
+<li><span class="dot">✓</span><span contenteditable="true" data-i18n="1">Selama di Jakarta, pakai MRT/TransJakarta untuk rute dekat stasiun (Monas, Kota Tua, Thamrin) biar hemat dan bebas macet, baru pakai taksi online untuk area yang lebih jauh seperti Ancol atau PIK.</span></li>
+</ul>
+</div>
+<footer class="credit" data-i18n="1">Halaman ini untuk dilihat &amp; catatan pribadi (edit tersimpan di HP/browser masing-masing). Untuk edit bareng teman secara real-time, pakai spreadsheet itinerary yang di-share lewat Google Drive.</footer>
+<script type="application/json" id="i18n-data">{"Itinerary 8 Hari · Jawa Timur — Tengah — Barat": "8天行程 · 东爪哇—中爪哇—西爪哇", "Perjalanan darat lintas Jawa: sunrise di kaldera Bromo, dua malam di Malang, lanjut kereta ke Yogyakarta, lalu kereta kembali ke Jakarta untuk 3 hari jalan-jalan kota — mall, wisata sejarah, dan hiburan tepi pantai.": "穿越爪哇岛的陆路旅程：在婆罗摩火山口看日出，玛琅住两晚，接着搭火车前往日惹，再搭火车回雅加达，展开3天的城市之旅——商场、历史古迹与海边娱乐。", "Hari perjalanan": "行程天数", "Kota disinggahi": "途经城市", "Moda transportasi": "交通方式", "Sunrise di atas awan": "云海日出", "Ketuk nomor hari di atas untuk lompat langsung ke bagian itu": "点击上方的日期数字可直接跳转到该部分", "+ Tambah Hari": "+ 添加一天", "⬇ Unduh Salinan": "⬇ 下载副本", "+ Tambah Hari Baru": "+ 添加新的一天", "Jakarta": "雅加达", "Surabaya": "泗水", "Cemoro Lawang": "芝莫罗拉旺", "Viewpoint Bromo": "婆罗摩观景点", "Malang": "玛琅", "Kota Batu": "巴图市", "Yogyakarta": "日惹", "Borobudur": "婆罗浮屠", "Prambanan": "普兰巴南", "Kota Tua": "老城区", "Grand Indonesia": "Grand Indonesia商场", "Monas": "莫纳斯纪念塔", "Bundaran HI / Thamrin": "HI环岛/唐林", "Ancol": "安佐尔", "PIK Avenue": "PIK Avenue", "Jakarta → Surabaya → Bromo": "雅加达 → 泗水 → 婆罗摩", "Sunrise Bromo → turun ke Malang": "婆罗摩日出 → 前往玛琅", "Eksplorasi Malang & Batu": "探索玛琅与巴图", "Naik kereta ke Yogyakarta": "搭火车前往日惹", "Candi Borobudur & Prambanan": "婆罗浮屠与普兰巴南寺庙", "Hari perjalanan: Yogyakarta → Jakarta": "交通日：日惹 → 雅加达", "Kota Tua & belanja di Grand Indonesia": "老城区与Grand Indonesia购物", "Monas & pusat kota modern": "莫纳斯纪念塔与现代市中心", "Ancol seharian, lalu PIK Avenue": "安佐尔一整天，接着前往PIK Avenue", "Terbang pagi ke Surabaya, lalu lanjut naik travel/shuttle share menuju Cemoro Lawang di kaki Bromo. Sore hari bisa jalan santai menikmati udara pegunungan sebelum sunrise besok.": "清晨飞往泗水，接着搭乘拼车客运前往婆罗摩山脚下的芝莫罗拉旺。下午可以悠闲散步，享受山区空气，为明天的日出做准备。", "Bangun jam 3 pagi, naik jeep menuju titik sunrise (Seruni Point/King Kong Hill), lanjut ke lautan pasir dan kawah. Jeep yang sama bisa langsung mengantar turun ke Malang lewat jalur Tumpang.": "凌晨3点起床，搭乘吉普车前往日出观景点（Seruni Point/金刚山），接着前往沙海与火山口。同一辆吉普车可以直接送你经Tumpang路线下山到玛琅。", "Hari santai keliling kawasan Batu: Jawa Timur Park 3 untuk wisata dino & edukasi di pagi-siang hari, lalu Museum Angkut di sore-malam hari yang lebih nyaman karena tidak terlalu panas.": "轻松的一天游览巴图地区：上午到中午参观东爪哇公园3号（恐龙与教育主题），傍晚到晚上则前往交通博物馆，此时天气较凉爽舒适。", "Dari Stasiun Malang Kota Baru, naik kereta menuju Yogyakarta. Sore hari check-in penginapan lalu jalan-jalan santai menyusuri Malioboro sambil mencicipi kuliner kaki lima.": "从玛琅新城火车站搭火车前往日惹。傍晚办理酒店入住后，可以悠闲漫步马利奥波罗街，顺便品尝街边小吃。", "Pagi buta ke Borobudur untuk menghindari terik dan keramaian, siang kembali ke kota untuk istirahat, sore lanjut ke Prambanan untuk menikmati siluet candi saat matahari mulai turun.": "清晨前往婆罗浮屠，避开炎热与人潮；中午回市区休息；傍晚再前往普兰巴南，欣赏夕阳下寺庙的剪影。", "Naik kereta eksekutif dari Yogyakarta langsung menuju Stasiun Gambir, Jakarta. Nikmati pemandangan terakhir sawah dan pegunungan Jawa Tengah sebelum kembali ke hiruk-pikuk ibu kota. Tiba sore/malam, check-in penginapan dan istirahat.": "搭乘豪华火车从日惹直达雅加达甘比尔火车站。在返回繁华首都之前，欣赏中爪哇最后的稻田与山景。傍晚或夜间抵达，办理入住后休息。", "Pagi jelajahi Kota Tua: Taman Fatahillah, museum-museum era kolonial, dan sepeda ontel khas Batavia. Siang istirahat, lalu sore-malam lanjut ke Grand Indonesia untuk makan malam dan belanja di salah satu mall terbesar Jakarta.": "上午探索老城区：法达希拉广场、殖民时期的博物馆，以及巴达维亚特色老式自行车。中午休息，傍晚到晚上前往Grand Indonesia，在雅加达最大的商场之一享用晚餐并购物。", "Pagi naik ke puncak Monas untuk melihat panorama Jakarta dari atas, mampir ke museum sejarah di dalamnya. Sore jalan-jalan santai di sekitar Bundaran HI, lalu lanjut nongkrong atau belanja di mall sekitar Thamrin/Senayan.": "上午登上莫纳斯纪念塔顶端俯瞰雅加达全景，顺道参观塔内的历史博物馆。傍晚在HI环岛周边悠闲散步，接着前往唐林/圣纳延一带的商场逛街或小憩。", "Seharian penuh di Ancol — Dunia Fantasi untuk wahana, atau Sea World/Jakarta Aquarium untuk yang lebih santai. Malam terakhir, tutup trip dengan nongkrong di PIK Avenue: kafe estetik, bioskop, dan suasana modern tepi laut.": "在安佐尔度过完整的一天——梦幻世界游乐园，或是较为悠闲的海洋世界/雅加达水族馆。最后一晚，在PIK Avenue以悠闲的咖啡馆、电影院与现代海滨氛围为旅程画下句点。", "Moda 1": "交通方式1", "Moda 2": "交通方式2", "Estimasi biaya": "预估费用", "Moda": "交通方式", "Durasi turun": "下山时长", "Jarak tempuh": "行驶距离", "Durasi": "时长", "Total jarak": "总距离", "Highlight": "亮点", "Tips": "小提示", "Pesawat, ±1,5 jam": "飞机，约1.5小时", "Travel/shuttle, ±3,5 jam": "拼车客运，约3.5小时", "Rp 550–850rb": "Rp 55万–85万", "Jeep 4x4 (share 4–6 orang)": "四驱吉普车（4-6人共乘）", "±2,5–3 jam ke Malang": "前往玛琅约2.5-3小时", "Rp 450–600rb/jeep": "Rp 45万–60万/辆吉普车", "Taksi online / mobil sewa": "网约车/租车", "±20–30 menit antar lokasi": "各地点间约20-30分钟", "Rp 350–450rb (tiket + transport)": "Rp 35万–45万（含门票与交通）", "Kereta (Malioboro Ekspres/Matarmaja)": "火车（马利奥波罗特快/Matarmaja号）", "±5,5–6 jam": "约5.5-6小时", "Rp 150–300rb": "Rp 15万–30万", "Mobil sewa + sopir (day trip)": "租车含司机（一日游）", "±90 menit Borobudur, ±45 menit Prambanan": "婆罗浮屠约90分钟，普兰巴南约45分钟", "Rp 600–800rb (mobil + tiket masuk)": "Rp 60万–80万（含租车与门票）", "Kereta (Taksaka/Argo Lawu/Argo Dwipangga)": "火车（Taksaka/Argo Lawu/Argo Dwipangga号）", "±7,5–8 jam": "约7.5-8小时", "Rp 300–500rb": "Rp 30万–50万", "Taksi online/MRT+TransJakarta": "网约车/地铁+TransJakarta公交", "Wisata sejarah + mall": "历史古迹+商场", "Rp 250–400rb (tanpa belanja)": "Rp 25万–40万（不含购物）", "Taksi online/MRT": "网约车/地铁", "Booking tiket puncak Monas online lebih dulu": "建议提前在线预订莫纳斯塔顶门票", "Rp 200–350rb (tanpa belanja)": "Rp 20万–35万（不含购物）", "Taksi online/mobil sewa": "网约车/租车", "Wahana + kuliner malam": "游乐设施+夜间美食", "Rp 400–600rb (termasuk tiket Dufan)": "Rp 40万–60万（含梦幻世界门票）", "Jadwal jam per jam": "逐时行程安排", "Rekomendasi penginapan di Cemoro Lawang": "芝莫罗拉旺住宿推荐", "Penerbangan Jakarta (CGK) → Surabaya (Juanda), pilih Citilink/Lion Air/Batik Air.": "雅加达（CGK）飞往泗水（Juanda机场）的航班，可选择Citilink/Lion Air/Batik Air。", "Tiba di Bandara Juanda, ambil bagasi, sarapan ringan di area bandara.": "抵达Juanda机场，领取行李，在机场简单用早餐。", "Naik travel/shuttle langsung dari bandara ke Cemoro Lawang (booking H-1 lewat WA agen travel).": "从机场直接搭乘拼车客运前往芝莫罗拉旺（提前一天通过WhatsApp向旅行社预订）。", "Tiba & check-in di Cemoro Lawang, titik kumpul jeep untuk besok pagi.": "抵达芝莫罗拉旺并办理入住，此处也是明早吉普车的集合点。", "Istirahat, makan siang, jalan santai lihat lanskap sekitar penginapan.": "休息、用午餐，在住宿周边悠闲散步欣赏风景。", "Makan malam di warung lokal, siapkan jaket tebal untuk besok.": "在当地小吃摊用晚餐，准备好明天要穿的厚外套。", "Tidur cepat — besok bangun jam 2 pagi!": "早点休息——明天凌晨2点就要起床！", "Bangun, jeep 4x4 jemput di depan penginapan (booking sehari sebelumnya).": "起床，四驱吉普车会在住宿门口接你（前一天已预订）。", "Berangkat naik jeep menuju viewpoint sunrise.": "搭乘吉普车前往日出观景点。", "Tiba di Penanjakan 1 (viewpoint terbaik, view ke arah Semeru) — datang lebih awal karena cepat penuh saat weekend. Alternatif lebih sepi: King Kong Hill/Seruni Point.": "抵达Penanjakan 1（视野最佳，可看到Semeru火山）——周末容易客满，建议提早抵达。人较少的替代地点：金刚山/Seruni Point。", "Sunrise muncul — pakai jaket tebal, suhu bisa di bawah 10°C.": "日出时分——请穿厚外套，气温可能低于10°C。", "Turun dari viewpoint, jeep lanjut ke Kawah Bromo & lautan pasir.": "从观景点下山，吉普车接着前往婆罗摩火山口与沙海。", "Naik tangga ke bibir kawah, foto di Pasir Berbisik/Bukit Teletubbies.": "沿台阶登上火山口边缘，在低语沙丘/天线宝宝山拍照。", "Kembali ke penginapan, sarapan, check-out.": "返回住宿，用早餐并办理退房。", "Lanjut turun ke Malang via jalur Tumpang, ±2,5–3 jam.": "接着经Tumpang路线下山前往玛琅，约2.5-3小时。", "Tiba di Malang, check-in hotel, istirahat siang.": "抵达玛琅，办理酒店入住，午间休息。", "Cemara Indah Hotel & Tour": "Cemara Indah 酒店", "Cafe Lava Hostel": "Cafe Lava 旅舍", "Lava View Lodge": "Lava View 山庄", "Paling dekat pintu masuk taman nasional & titik kumpul jeep": "最靠近国家公园入口与吉普车集合点", "Sarapan buffet enak, cocok untuk backpacker": "早餐自助餐美味，适合背包客", "View langsung ke Gunung Bromo & Batok, ~1–2,2jt/malam": "可直接眺望婆罗摩火山与巴托克火山，约100万-220万印尼盾/晚", "Tips hemat waktu & biaya": "省时省钱小贴士", "Catatan singkat, bisa ikut diedit di Mode Edit": "简短备注，可在编辑模式中一起修改", "Pesan tiket kereta lewat KAI Access H-30 untuk harga paling murah, terutama kelas ekonomi/bisnis.": "提前30天透过KAI Access应用程式订火车票价格最划算，尤其是经济舱/商务舱。", "Cari paket jeep Bromo yang sudah termasuk antar turun ke Malang, jadi tak perlu bayar transport tambahan.": "选择已包含送到玛琅服务的婆罗摩吉普车套餐，就不用额外支付交通费。", "Rute Yogyakarta–Jakarta paling panjang; naik pesawat (±1,5 jam) jika ingin lebih hemat waktu, atau tetap kereta untuk hemat biaya sambil menikmati pemandangan.": "日惹到雅加达是最长的一段路程；若想省时间可搭飞机（约1.5小时），或搭火车省钱同时欣赏沿途风景。", "Selama di Jakarta, pakai MRT/TransJakarta untuk rute dekat stasiun (Monas, Kota Tua, Thamrin) biar hemat dan bebas macet, baru pakai taksi online untuk area yang lebih jauh seperti Ancol atau PIK.": "在雅加达期间，靠近车站的路线（莫纳斯、老城区、唐林）搭地铁/TransJakarta既省钱又不塞车，较远的安佐尔或PIK等地区再改搭网约车。", "Halaman ini untuk dilihat & catatan pribadi (edit tersimpan di HP/browser masing-masing). Untuk edit bareng teman secara real-time, pakai spreadsheet itinerary yang di-share lewat Google Drive.": "本页面用于查看与个人笔记（编辑内容仅保存在各自的手机/浏览器中）。若要与朋友即时共同编辑，请使用透过Google云端硬盘共享的行程表。", "Bromo": "婆罗摩", "Sunrise": "日出", "Jogja": "日惹", "Candi": "寺庙", "Ke Jkt": "往雅加达", "Cemoro Lawang, Bromo, Indonesia": "芝莫罗拉旺，婆罗摩，印度尼西亚", "Penanjakan 1, Gunung Bromo, Indonesia": "Penanjakan 1，婆罗摩火山，印度尼西亚", "Batu, Malang, Jawa Timur, Indonesia": "巴图，玛琅，东爪哇，印度尼西亚", "Jalan Malioboro, Yogyakarta, Indonesia": "马利奥波罗街，日惹，印度尼西亚", "Candi Borobudur, Magelang, Indonesia": "婆罗浮屠寺，马格朗，印度尼西亚", "Stasiun Tugu Yogyakarta, Indonesia": "日惹图古火车站，印度尼西亚", "Kota Tua Jakarta, Fatahillah, Indonesia": "雅加达老城区，法达希拉，印度尼西亚", "Monumen Nasional, Jakarta, Indonesia": "国家纪念塔，雅加达，印度尼西亚", "Ancol Dreamland, Jakarta, Indonesia": "安佐尔梦幻世界，雅加达，印度尼西亚", "Buka di Maps ↗": "在地图中打开 ↗"}</script>
 <script>
 const timelineEl = document.getElementById('timeline');
+
+// ---------- LANGUAGE TOGGLE (Indonesia / 中文) ----------
+const I18N = JSON.parse(document.getElementById('i18n-data').textContent);
+const HERO_TITLE = {
+  id: 'Bromo, Malang, lalu <em>menyusuri rel</em> kembali ke Jakarta.',
+  zh: '婆罗摩、玛琅，然后<em>沿铁路</em>返回雅加达。'
+};
+const EDIT_LABEL = {
+  id: { off: '✎ Mode Edit', on: '✓ Selesai Edit' },
+  zh: { off: '✎ 编辑模式', on: '✓ 完成编辑' }
+};
+const LANG_BTN_LABEL = { id: '🌐 中文', zh: '🌐 Indonesia' };
+let currentLang = 'id';
+
+function setLang(lang){
+  currentLang = lang;
+
+  document.querySelectorAll('[data-i18n="1"]').forEach(el => {
+    if(!el.dataset.origText){ el.dataset.origText = el.textContent; }
+    const orig = el.dataset.origText;
+    el.textContent = (lang === 'zh' && I18N[orig]) ? I18N[orig] : orig;
+  });
+
+  const hero = document.getElementById('heroTitle');
+  if(hero){ hero.innerHTML = HERO_TITLE[lang]; }
+
+  const editBtn = document.getElementById('editBtn');
+  const editingOn = document.body.classList.contains('edit-mode');
+  editBtn.textContent = editingOn ? EDIT_LABEL[lang].on : EDIT_LABEL[lang].off;
+
+  document.getElementById('langBtn').textContent = LANG_BTN_LABEL[lang];
+  document.documentElement.lang = lang === 'zh' ? 'zh' : 'id';
+}
+
+function toggleLang(){
+  setLang(currentLang === 'id' ? 'zh' : 'id');
+}
 
 function rewireTimelineButtons(){
   timelineEl.querySelectorAll('.day-delete').forEach(btn => {
@@ -946,7 +956,7 @@ function observeDayCards(){
 function toggleEdit(){
   document.body.classList.toggle('edit-mode');
   const on = document.body.classList.contains('edit-mode');
-  document.getElementById('editBtn').textContent = on ? '✓ Selesai Edit' : '✎ Mode Edit';
+  document.getElementById('editBtn').textContent = on ? EDIT_LABEL[currentLang].on : EDIT_LABEL[currentLang].off;
 }
 
 function addDay(){
